@@ -2,7 +2,6 @@
 //  FashionaleClothesCustomCell.swift
 //  ECommerceApp
 //
-//  Created by Nimish Mothgare on 11/07/23.
 //
 
 import UIKit
